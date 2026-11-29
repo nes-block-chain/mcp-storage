@@ -5,3 +5,13 @@ dist/
 !.env.example
 *.log
 
+
+# Private data must stay outside this public example
+/blackup_disk/
+/disk-inventory/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.copilot/
